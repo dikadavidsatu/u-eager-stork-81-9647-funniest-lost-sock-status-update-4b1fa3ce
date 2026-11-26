@@ -1,0 +1,1 @@
+{"description":"Prints and writes a single one-line lost sock status update to entry.txt for make.fun's Funniest Lost Sock Status Update bounty.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
